@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Project Kickoff"
+  short_description: "Ask Extended Pro for project starts"
+  default_prompt: "Use $pro-project-kickoff to ask ChatGPT Extended Pro for project-start guidance, save both responses, and use the saved advice going forward."

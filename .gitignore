@@ -1,0 +1,11 @@
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+__pycache__/
+node_modules/
+pro-project-kickoff-guidance.txt
