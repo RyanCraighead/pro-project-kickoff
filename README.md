@@ -23,9 +23,6 @@ git clone https://github.com/RyanCraighead/pro-project-kickoff.git (Join-Path $s
 
 Restart Codex after installing so the skill is discovered.
 
-## Share Later
-
-This repository is intended to stay private until you are ready to share it. To share privately, invite collaborators from the GitHub repository settings. To publish it more broadly, change repository visibility from private to public after reviewing the contents.
 
 ## Security Notes
 
