@@ -1,4 +1,4 @@
-# Open AI has changed their usage policy and Pro is no longer available (it is ultra now) as such this repo is being archived.
+#As of 12/14/2026 Open AI has changed their usage policy and Pro is no longer available (it is ultra now) as such this repo is being archived.
 
 # Pro Project Kickoff
 
