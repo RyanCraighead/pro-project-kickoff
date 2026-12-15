@@ -1,3 +1,5 @@
+# Open AI has changed their usage policy and Pro is no longer available (it is ultra now) as such this repo is being archived.
+
 # Pro Project Kickoff
 
 Codex skill for asking ChatGPT Pro or Extended Pro for project-start guidance, saving the responses as local reference files, and using that guidance as advisory context while implementing the project.
